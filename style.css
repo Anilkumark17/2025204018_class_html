@@ -1,0 +1,26 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.hero{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.profile_container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1000px;
+  gap:100px;
+}
+
+.my_img {
+  width: 400px;
+  height: 300px;
+  border-radius: 50px;
+}
+
+ 
